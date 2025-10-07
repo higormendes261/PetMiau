@@ -1,0 +1,17 @@
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\bin\Release\net8.0\PetshopMiau.Data.deps.json
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\bin\Release\net8.0\PetshopMiau.Data.runtimeconfig.json
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\bin\Release\net8.0\PetshopMiau.Data.dll
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\bin\Release\net8.0\PetshopMiau.Data.pdb
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\bin\Release\net8.0\PetshopMiau.Core.dll
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\bin\Release\net8.0\PetshopMiau.Core.pdb
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\PetshopMiau.Data.csproj.AssemblyReference.cache
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\PetshopMiau.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\PetshopMiau.Data.AssemblyInfoInputs.cache
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\PetshopMiau.Data.AssemblyInfo.cs
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\PetshopMiau.Data.csproj.CoreCompileInputs.cache
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\PetshopM.FB053347.Up2Date
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\PetshopMiau.Data.dll
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\refint\PetshopMiau.Data.dll
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\PetshopMiau.Data.pdb
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\PetshopMiau.Data.genruntimeconfig.cache
+C:\Users\higor\source\repos\PetshopMiau\PetshopMiau.Data\obj\Release\net8.0\ref\PetshopMiau.Data.dll
